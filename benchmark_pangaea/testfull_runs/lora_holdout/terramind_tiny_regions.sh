@@ -15,8 +15,8 @@
 MODE=$1
 REGIONS=(SouthAsia Africa SouthAmerica)
 TEST_REGIONS=('South Asia' 'Africa' 'South America')
-CROSS_RUNS=(RUN_DIR_cross_SouthAsia RUN_DIR_cross_Africa RUN_DIR_cross_SouthAmerica)
-WITHIN_RUNS=(RUN_DIR_within_SouthAsia RUN_DIR_within_Africa RUN_DIR_within_SouthAmerica)
+CROSS_RUNS=(20261127_220427_997f4e_terramind_tiny_lora_reg_upernet_agbd-cross-SouthAsia 20261127_220428_d8ecf7_terramind_tiny_lora_reg_upernet_agbd-cross-Africa 20261127_220427_d61a8d_terramind_tiny_lora_reg_upernet_agbd-cross-SouthAmerica)
+WITHIN_RUNS=(20261127_220427_c4f5ff_terramind_tiny_lora_reg_upernet_agbd-within-SouthAsia 20261127_220427_510b9a_terramind_tiny_lora_reg_upernet_agbd-within-Africa 20261127_221416_108d7e_terramind_tiny_lora_reg_upernet_agbd-within-SouthAmerica)
 T=$((SLURM_ARRAY_TASK_ID-1))
 REGION=${REGIONS[$T]}
 case "$MODE" in

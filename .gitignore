@@ -103,3 +103,6 @@ model/wandb/*
 manuscript/*
 
 experiments/aef_leakage/data/*.np[yz]
+
+# regional / per-year tests of the pangaea runs (testfull_runs/lora_holdout/): <run>_test-<Region|2020>/
+benchmark_pangaea/results/*_test-*/
