@@ -1,0 +1,12 @@
+s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xwmyai6vnmnx7iv5a-0000000000-0000000000.tiff
+s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xf2bvdwl7ypxqqb6z-0000008192-0000008192.tiff
+s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xwgl5hn2w9w1u5rxe-0000008192-0000000000.tiff
+s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xf2bvdwl7ypxqqb6z-0000000000-0000008192.tiff
+s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xwgl5hn2w9w1u5rxe-0000000000-0000000000.tiff
+s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x5zzoiich9t4urfbk-0000008192-0000000000.tiff
+s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x5zzoiich9t4urfbk-0000008192-0000008192.tiff
+s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x0ov1n9sunjx7719y-0000008192-0000000000.tiff
+s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x5zzoiich9t4urfbk-0000000000-0000000000.tiff
+s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x5zzoiich9t4urfbk-0000000000-0000008192.tiff
+s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x0ov1n9sunjx7719y-0000000000-0000000000.tiff
+s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xvdv6jgeza5w1yce3-0000008192-0000000000.tiff

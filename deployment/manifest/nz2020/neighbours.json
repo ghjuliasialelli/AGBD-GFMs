@@ -1,0 +1,884 @@
+{
+ "x01idsc0gzfvice22-0000000000-0000000000": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x01idsc0gzfvice22-0000008192-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x01idsc0gzfvice22-0000008192-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x01idsc0gzfvice22-0000000000-0000008192.tiff"
+ },
+ "x01idsc0gzfvice22-0000000000-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x01idsc0gzfvice22-0000008192-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x01idsc0gzfvice22-0000008192-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xkdej3f4avvmdvrxk-0000008192-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x01idsc0gzfvice22-0000000000-0000000000.tiff"
+ },
+ "x01idsc0gzfvice22-0000008192-0000000000": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000000000-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000000000-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x01idsc0gzfvice22-0000008192-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x01idsc0gzfvice22-0000000000-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x01idsc0gzfvice22-0000000000-0000008192.tiff"
+ },
+ "x01idsc0gzfvice22-0000008192-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000000000-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000000000-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000000000-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x01idsc0gzfvice22-0000008192-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xkdej3f4avvmdvrxk-0000008192-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x01idsc0gzfvice22-0000000000-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x01idsc0gzfvice22-0000000000-0000008192.tiff"
+ },
+ "x082iw79swkvb8s6f-0000000000-0000000000": {
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xnjiyor2rfzxbapn9-0000008192-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xnjiyor2rfzxbapn9-0000008192-0000008192.tiff"
+ },
+ "x0ov1n9sunjx7719y-0000000000-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x5zzoiich9t4urfbk-0000008192-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x0ov1n9sunjx7719y-0000008192-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x5zzoiich9t4urfbk-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xvdv6jgeza5w1yce3-0000008192-0000000000.tiff"
+ },
+ "x0ov1n9sunjx7719y-0000008192-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xf2bvdwl7ypxqqb6z-0000000000-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xwgl5hn2w9w1u5rxe-0000000000-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x5zzoiich9t4urfbk-0000008192-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x5zzoiich9t4urfbk-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x0ov1n9sunjx7719y-0000000000-0000000000.tiff"
+ },
+ "x2iyvfex28s1hyb88-0000000000-0000008192": {
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x90f3oec3bp2ojhvf-0000008192-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x90f3oec3bp2ojhvf-0000000000-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xtygvs0mekoa72o3y-0000008192-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000008192-0000000000.tiff"
+ },
+ "x2xxrx4g3sdnbn60e-0000000000-0000008192": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x2xxrx4g3sdnbn60e-0000008192-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000008192-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000000000-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvc0hxstwus2jr6lr-0000008192-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvxavgkteshxmfdye-0000008192-0000000000.tiff"
+ },
+ "x2xxrx4g3sdnbn60e-0000008192-0000008192": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xgy53bdxxrmjd4kq7-0000000000-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000000000-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000008192-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x2xxrx4g3sdnbn60e-0000000000-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000000000-0000000000.tiff"
+ },
+ "x4bapj5lg38uj3t3h-0000000000-0000000000": {
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x4bapj5lg38uj3t3h-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000008192-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000008192-0000008192.tiff"
+ },
+ "x4bapj5lg38uj3t3h-0000000000-0000008192": {
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x4bapj5lg38uj3t3h-0000000000-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000008192-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000008192-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x62l1yfpptiqx59a0-0000008192-0000000000.tiff"
+ },
+ "x5zzoiich9t4urfbk-0000000000-0000000000": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x5zzoiich9t4urfbk-0000008192-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x5zzoiich9t4urfbk-0000008192-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x5zzoiich9t4urfbk-0000000000-0000008192.tiff"
+ },
+ "x5zzoiich9t4urfbk-0000000000-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x5zzoiich9t4urfbk-0000008192-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x5zzoiich9t4urfbk-0000008192-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x0ov1n9sunjx7719y-0000008192-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x5zzoiich9t4urfbk-0000000000-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x0ov1n9sunjx7719y-0000000000-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xvdv6jgeza5w1yce3-0000008192-0000000000.tiff"
+ },
+ "x5zzoiich9t4urfbk-0000008192-0000000000": {
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xf2bvdwl7ypxqqb6z-0000000000-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x5zzoiich9t4urfbk-0000008192-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x5zzoiich9t4urfbk-0000000000-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x5zzoiich9t4urfbk-0000000000-0000008192.tiff"
+ },
+ "x5zzoiich9t4urfbk-0000008192-0000008192": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xf2bvdwl7ypxqqb6z-0000000000-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xwgl5hn2w9w1u5rxe-0000000000-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x5zzoiich9t4urfbk-0000008192-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x0ov1n9sunjx7719y-0000008192-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x5zzoiich9t4urfbk-0000000000-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x5zzoiich9t4urfbk-0000000000-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x0ov1n9sunjx7719y-0000000000-0000000000.tiff"
+ },
+ "x62l1yfpptiqx59a0-0000000000-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000008192-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x62l1yfpptiqx59a0-0000008192-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000000000-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x62l1yfpptiqx59a0-0000000000-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xg3cu1s0qpzocqkbx-0000008192-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000008192-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000008192-0000008192.tiff"
+ },
+ "x62l1yfpptiqx59a0-0000000000-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x62l1yfpptiqx59a0-0000008192-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x62l1yfpptiqx59a0-0000000000-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000008192-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000008192-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xq1enaamemkpi4cnq-0000008192-0000000000.tiff"
+ },
+ "x62l1yfpptiqx59a0-0000008192-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x4bapj5lg38uj3t3h-0000000000-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000008192-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x62l1yfpptiqx59a0-0000000000-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x62l1yfpptiqx59a0-0000000000-0000008192.tiff"
+ },
+ "x6wpzk5hgqf00s365-0000000000-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xg3cu1s0qpzocqkbx-0000008192-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000008192-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000008192-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xg3cu1s0qpzocqkbx-0000000000-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000000000-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xdcstpykqrceomctk-0000008192-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000008192-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000008192-0000008192.tiff"
+ },
+ "x6wpzk5hgqf00s365-0000000000-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000008192-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000008192-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xq1enaamemkpi4cnq-0000008192-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000000000-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xq1enaamemkpi4cnq-0000000000-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000008192-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000008192-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xtgwopfs4147hy0mk-0000008192-0000000000.tiff"
+ },
+ "x6wpzk5hgqf00s365-0000008192-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000000000-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x62l1yfpptiqx59a0-0000000000-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x62l1yfpptiqx59a0-0000000000-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xg3cu1s0qpzocqkbx-0000008192-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000008192-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xg3cu1s0qpzocqkbx-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000000000-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000000000-0000008192.tiff"
+ },
+ "x6wpzk5hgqf00s365-0000008192-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x62l1yfpptiqx59a0-0000000000-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x62l1yfpptiqx59a0-0000000000-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000008192-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xq1enaamemkpi4cnq-0000008192-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000000000-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000000000-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xq1enaamemkpi4cnq-0000000000-0000000000.tiff"
+ },
+ "x8kqjqwhe6q6z6ik3-0000000000-0000008192": {
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000008192-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000000000-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000008192-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000008192-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000008192-0000000000.tiff"
+ },
+ "x90f3oec3bp2ojhvf-0000000000-0000000000": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x90f3oec3bp2ojhvf-0000008192-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x90f3oec3bp2ojhvf-0000008192-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x2iyvfex28s1hyb88-0000000000-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x90f3oec3bp2ojhvf-0000000000-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xtygvs0mekoa72o3y-0000008192-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000008192-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000008192-0000008192.tiff"
+ },
+ "x90f3oec3bp2ojhvf-0000000000-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x90f3oec3bp2ojhvf-0000008192-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x90f3oec3bp2ojhvf-0000008192-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x90f3oec3bp2ojhvf-0000000000-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000008192-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000008192-0000008192.tiff"
+ },
+ "x90f3oec3bp2ojhvf-0000008192-0000000000": {
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x90f3oec3bp2ojhvf-0000008192-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x2iyvfex28s1hyb88-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x90f3oec3bp2ojhvf-0000000000-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x90f3oec3bp2ojhvf-0000000000-0000008192.tiff"
+ },
+ "x90f3oec3bp2ojhvf-0000008192-0000008192": {
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x90f3oec3bp2ojhvf-0000008192-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x90f3oec3bp2ojhvf-0000000000-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x90f3oec3bp2ojhvf-0000000000-0000008192.tiff"
+ },
+ "xadzb7w2quemdq9tu-0000000000-0000000000": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000008192-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000008192-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x01idsc0gzfvice22-0000008192-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x01idsc0gzfvice22-0000008192-0000008192.tiff"
+ },
+ "xadzb7w2quemdq9tu-0000000000-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000008192-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000008192-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000008192-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000000000-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000000000-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x01idsc0gzfvice22-0000008192-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x01idsc0gzfvice22-0000008192-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xkdej3f4avvmdvrxk-0000008192-0000000000.tiff"
+ },
+ "xadzb7w2quemdq9tu-0000008192-0000000000": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xdcstpykqrceomctk-0000000000-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xdcstpykqrceomctk-0000000000-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000008192-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000000000-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000000000-0000008192.tiff"
+ },
+ "xadzb7w2quemdq9tu-0000008192-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xdcstpykqrceomctk-0000000000-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xdcstpykqrceomctk-0000000000-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000000000-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000008192-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000008192-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000000000-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000000000-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000000000-0000000000.tiff"
+ },
+ "xbottocf091xrhyei-0000008192-0000008192": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvc0hxstwus2jr6lr-0000000000-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvxavgkteshxmfdye-0000000000-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xuvwe8stcmfvnlsmp-0000008192-0000000000.tiff"
+ },
+ "xbx8gygz67ukw6wlq-0000000000-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000008192-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000008192-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000008192-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000000000-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000000000-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000008192-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xfph4n6dxma9g5bvs-0000008192-0000000000.tiff"
+ },
+ "xbx8gygz67ukw6wlq-0000000000-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000008192-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000008192-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xjc3h146slqspr8ln-0000008192-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000000000-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xjc3h146slqspr8ln-0000000000-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xfph4n6dxma9g5bvs-0000008192-0000000000.tiff"
+ },
+ "xbx8gygz67ukw6wlq-0000008192-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x8kqjqwhe6q6z6ik3-0000000000-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000000000-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000000000-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000008192-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000008192-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000000000-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000000000-0000008192.tiff"
+ },
+ "xbx8gygz67ukw6wlq-0000008192-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000000000-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000000000-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xpom18rl2bxi8gz0f-0000000000-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000008192-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xjc3h146slqspr8ln-0000008192-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000000000-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000000000-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xjc3h146slqspr8ln-0000000000-0000000000.tiff"
+ },
+ "xd3xddygxlf26p6nk-0000008192-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000000000-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xtgwopfs4147hy0mk-0000000000-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xtgwopfs4147hy0mk-0000000000-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000008192-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000000000-0000008192.tiff"
+ },
+ "xdcstpykqrceomctk-0000000000-0000000000": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xdcstpykqrceomctk-0000008192-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xdcstpykqrceomctk-0000008192-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xdcstpykqrceomctk-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000008192-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000008192-0000008192.tiff"
+ },
+ "xdcstpykqrceomctk-0000000000-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xdcstpykqrceomctk-0000008192-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xdcstpykqrceomctk-0000008192-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000008192-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xdcstpykqrceomctk-0000000000-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000000000-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000008192-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000008192-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000008192-0000000000.tiff"
+ },
+ "xdcstpykqrceomctk-0000008192-0000000000": {
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xg3cu1s0qpzocqkbx-0000000000-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xdcstpykqrceomctk-0000008192-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xdcstpykqrceomctk-0000000000-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xdcstpykqrceomctk-0000000000-0000008192.tiff"
+ },
+ "xdcstpykqrceomctk-0000008192-0000008192": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xg3cu1s0qpzocqkbx-0000000000-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000000000-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xdcstpykqrceomctk-0000008192-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000008192-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xdcstpykqrceomctk-0000000000-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xdcstpykqrceomctk-0000000000-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000000000-0000000000.tiff"
+ },
+ "xf2bvdwl7ypxqqb6z-0000000000-0000008192": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xf2bvdwl7ypxqqb6z-0000008192-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xwgl5hn2w9w1u5rxe-0000008192-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xwgl5hn2w9w1u5rxe-0000000000-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x5zzoiich9t4urfbk-0000008192-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x5zzoiich9t4urfbk-0000008192-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x0ov1n9sunjx7719y-0000008192-0000000000.tiff"
+ },
+ "xf2bvdwl7ypxqqb6z-0000008192-0000008192": {
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xwmyai6vnmnx7iv5a-0000000000-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xwgl5hn2w9w1u5rxe-0000008192-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xf2bvdwl7ypxqqb6z-0000000000-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xwgl5hn2w9w1u5rxe-0000000000-0000000000.tiff"
+ },
+ "xfph4n6dxma9g5bvs-0000000000-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000008192-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xfph4n6dxma9g5bvs-0000008192-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000000000-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvxavgkteshxmfdye-0000008192-0000008192.tiff"
+ },
+ "xfph4n6dxma9g5bvs-0000008192-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000000000-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000000000-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000000000-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000008192-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xfph4n6dxma9g5bvs-0000000000-0000000000.tiff"
+ },
+ "xg3cu1s0qpzocqkbx-0000000000-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xg3cu1s0qpzocqkbx-0000008192-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xg3cu1s0qpzocqkbx-0000008192-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000008192-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000000000-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xdcstpykqrceomctk-0000008192-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xdcstpykqrceomctk-0000008192-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000008192-0000000000.tiff"
+ },
+ "xg3cu1s0qpzocqkbx-0000008192-0000000000": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000000000-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000000000-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xg3cu1s0qpzocqkbx-0000008192-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xg3cu1s0qpzocqkbx-0000000000-0000008192.tiff"
+ },
+ "xg3cu1s0qpzocqkbx-0000008192-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000000000-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000000000-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x62l1yfpptiqx59a0-0000000000-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xg3cu1s0qpzocqkbx-0000008192-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000008192-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xg3cu1s0qpzocqkbx-0000000000-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000000000-0000000000.tiff"
+ },
+ "xgy53bdxxrmjd4kq7-0000000000-0000008192": {
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000008192-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000000000-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x2xxrx4g3sdnbn60e-0000008192-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000008192-0000000000.tiff"
+ },
+ "xhk9wthy1gp423p9g-0000000000-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xnjiyor2rfzxbapn9-0000008192-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xhk9wthy1gp423p9g-0000008192-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xnjiyor2rfzxbapn9-0000000000-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xhk9wthy1gp423p9g-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xsgmmpo9xykssqpdy-0000008192-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xsgmmpo9xykssqpdy-0000008192-0000008192.tiff"
+ },
+ "xhk9wthy1gp423p9g-0000000000-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xhk9wthy1gp423p9g-0000008192-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xhk9wthy1gp423p9g-0000000000-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xsgmmpo9xykssqpdy-0000008192-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xsgmmpo9xykssqpdy-0000008192-0000008192.tiff"
+ },
+ "xhk9wthy1gp423p9g-0000008192-0000000000": {
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xnjiyor2rfzxbapn9-0000008192-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xnjiyor2rfzxbapn9-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xhk9wthy1gp423p9g-0000000000-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xhk9wthy1gp423p9g-0000000000-0000008192.tiff"
+ },
+ "xjc3h146slqspr8ln-0000000000-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000008192-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xjc3h146slqspr8ln-0000008192-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000000000-0000008192.tiff"
+ },
+ "xjc3h146slqspr8ln-0000008192-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000000000-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xpom18rl2bxi8gz0f-0000000000-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xpom18rl2bxi8gz0f-0000000000-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000008192-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xjc3h146slqspr8ln-0000000000-0000000000.tiff"
+ },
+ "xkdej3f4avvmdvrxk-0000008192-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000000000-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000000000-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000000000-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x01idsc0gzfvice22-0000008192-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x01idsc0gzfvice22-0000000000-0000008192.tiff"
+ },
+ "xksoe6pk8f2d4ikis-0000000000-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x2xxrx4g3sdnbn60e-0000008192-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000008192-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000008192-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x2xxrx4g3sdnbn60e-0000000000-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000000000-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvc0hxstwus2jr6lr-0000008192-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvxavgkteshxmfdye-0000008192-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvxavgkteshxmfdye-0000008192-0000008192.tiff"
+ },
+ "xksoe6pk8f2d4ikis-0000000000-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000008192-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000008192-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xfph4n6dxma9g5bvs-0000008192-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000000000-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xfph4n6dxma9g5bvs-0000000000-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvxavgkteshxmfdye-0000008192-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvxavgkteshxmfdye-0000008192-0000008192.tiff"
+ },
+ "xksoe6pk8f2d4ikis-0000008192-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xgy53bdxxrmjd4kq7-0000000000-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000000000-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000000000-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x2xxrx4g3sdnbn60e-0000008192-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000008192-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x2xxrx4g3sdnbn60e-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000000000-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000000000-0000008192.tiff"
+ },
+ "xksoe6pk8f2d4ikis-0000008192-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000000000-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000000000-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000000000-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000008192-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xfph4n6dxma9g5bvs-0000008192-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000000000-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000000000-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xfph4n6dxma9g5bvs-0000000000-0000000000.tiff"
+ },
+ "xmxmyp6potvc000r7-0000000000-0000000000": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000008192-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000008192-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xgy53bdxxrmjd4kq7-0000000000-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000000000-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x2xxrx4g3sdnbn60e-0000008192-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000008192-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000008192-0000008192.tiff"
+ },
+ "xmxmyp6potvc000r7-0000000000-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000008192-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000008192-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000008192-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000000000-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000000000-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000008192-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000008192-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xfph4n6dxma9g5bvs-0000008192-0000000000.tiff"
+ },
+ "xmxmyp6potvc000r7-0000008192-0000000000": {
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x8kqjqwhe6q6z6ik3-0000000000-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000008192-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xgy53bdxxrmjd4kq7-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000000000-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000000000-0000008192.tiff"
+ },
+ "xmxmyp6potvc000r7-0000008192-0000008192": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x8kqjqwhe6q6z6ik3-0000000000-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000000000-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000008192-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000008192-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000000000-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000000000-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000000000-0000000000.tiff"
+ },
+ "xnjiyor2rfzxbapn9-0000000000-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xnjiyor2rfzxbapn9-0000008192-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xnjiyor2rfzxbapn9-0000008192-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xhk9wthy1gp423p9g-0000008192-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xhk9wthy1gp423p9g-0000000000-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xsgmmpo9xykssqpdy-0000008192-0000000000.tiff"
+ },
+ "xnjiyor2rfzxbapn9-0000008192-0000000000": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x082iw79swkvb8s6f-0000000000-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xnjiyor2rfzxbapn9-0000008192-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xnjiyor2rfzxbapn9-0000000000-0000008192.tiff"
+ },
+ "xnjiyor2rfzxbapn9-0000008192-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x082iw79swkvb8s6f-0000000000-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xnjiyor2rfzxbapn9-0000008192-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xhk9wthy1gp423p9g-0000008192-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xnjiyor2rfzxbapn9-0000000000-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xhk9wthy1gp423p9g-0000000000-0000000000.tiff"
+ },
+ "xohf7dqlyof49clmm-0000000000-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xdcstpykqrceomctk-0000008192-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000008192-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000008192-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xdcstpykqrceomctk-0000000000-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000000000-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000008192-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000008192-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000008192-0000008192.tiff"
+ },
+ "xohf7dqlyof49clmm-0000000000-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000008192-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000008192-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xtgwopfs4147hy0mk-0000008192-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000000000-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xtgwopfs4147hy0mk-0000000000-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000008192-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000008192-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xd3xddygxlf26p6nk-0000008192-0000000000.tiff"
+ },
+ "xohf7dqlyof49clmm-0000008192-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xg3cu1s0qpzocqkbx-0000000000-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000000000-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000000000-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xdcstpykqrceomctk-0000008192-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000008192-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xdcstpykqrceomctk-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000000000-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000000000-0000008192.tiff"
+ },
+ "xohf7dqlyof49clmm-0000008192-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000000000-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000000000-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xq1enaamemkpi4cnq-0000000000-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000008192-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xtgwopfs4147hy0mk-0000008192-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000000000-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000000000-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xtgwopfs4147hy0mk-0000000000-0000000000.tiff"
+ },
+ "xpom18rl2bxi8gz0f-0000000000-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000008192-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xpom18rl2bxi8gz0f-0000008192-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xpom18rl2bxi8gz0f-0000008192-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000000000-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xpom18rl2bxi8gz0f-0000000000-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000008192-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xjc3h146slqspr8ln-0000008192-0000000000.tiff"
+ },
+ "xpom18rl2bxi8gz0f-0000000000-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xpom18rl2bxi8gz0f-0000008192-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xpom18rl2bxi8gz0f-0000008192-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xpom18rl2bxi8gz0f-0000000000-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xjc3h146slqspr8ln-0000008192-0000000000.tiff"
+ },
+ "xpom18rl2bxi8gz0f-0000008192-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xtygvs0mekoa72o3y-0000000000-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000000000-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000000000-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000008192-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xpom18rl2bxi8gz0f-0000008192-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xpom18rl2bxi8gz0f-0000000000-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xpom18rl2bxi8gz0f-0000000000-0000008192.tiff"
+ },
+ "xpom18rl2bxi8gz0f-0000008192-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000000000-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000000000-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xpom18rl2bxi8gz0f-0000008192-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xpom18rl2bxi8gz0f-0000000000-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xpom18rl2bxi8gz0f-0000000000-0000008192.tiff"
+ },
+ "xq1enaamemkpi4cnq-0000000000-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000008192-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xq1enaamemkpi4cnq-0000008192-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xq1enaamemkpi4cnq-0000008192-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000000000-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xq1enaamemkpi4cnq-0000000000-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000008192-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xtgwopfs4147hy0mk-0000008192-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xtgwopfs4147hy0mk-0000008192-0000008192.tiff"
+ },
+ "xq1enaamemkpi4cnq-0000000000-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xq1enaamemkpi4cnq-0000008192-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xq1enaamemkpi4cnq-0000008192-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xq1enaamemkpi4cnq-0000000000-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xtgwopfs4147hy0mk-0000008192-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xtgwopfs4147hy0mk-0000008192-0000008192.tiff"
+ },
+ "xq1enaamemkpi4cnq-0000008192-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x62l1yfpptiqx59a0-0000000000-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000008192-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xq1enaamemkpi4cnq-0000008192-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xq1enaamemkpi4cnq-0000000000-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xq1enaamemkpi4cnq-0000000000-0000008192.tiff"
+ },
+ "xq1enaamemkpi4cnq-0000008192-0000008192": {
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xq1enaamemkpi4cnq-0000008192-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xq1enaamemkpi4cnq-0000000000-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xq1enaamemkpi4cnq-0000000000-0000008192.tiff"
+ },
+ "xsgmmpo9xykssqpdy-0000000000-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xsgmmpo9xykssqpdy-0000008192-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xsgmmpo9xykssqpdy-0000008192-0000008192.tiff"
+ },
+ "xsgmmpo9xykssqpdy-0000008192-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xnjiyor2rfzxbapn9-0000000000-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xhk9wthy1gp423p9g-0000000000-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xhk9wthy1gp423p9g-0000000000-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xsgmmpo9xykssqpdy-0000008192-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xsgmmpo9xykssqpdy-0000000000-0000008192.tiff"
+ },
+ "xsgmmpo9xykssqpdy-0000008192-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xhk9wthy1gp423p9g-0000000000-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xhk9wthy1gp423p9g-0000000000-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xsgmmpo9xykssqpdy-0000008192-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xsgmmpo9xykssqpdy-0000000000-0000008192.tiff"
+ },
+ "xtgwopfs4147hy0mk-0000000000-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000008192-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xtgwopfs4147hy0mk-0000008192-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xtgwopfs4147hy0mk-0000008192-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000000000-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xtgwopfs4147hy0mk-0000000000-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000008192-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xd3xddygxlf26p6nk-0000008192-0000000000.tiff"
+ },
+ "xtgwopfs4147hy0mk-0000000000-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xtgwopfs4147hy0mk-0000008192-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xtgwopfs4147hy0mk-0000008192-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xtgwopfs4147hy0mk-0000000000-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xd3xddygxlf26p6nk-0000008192-0000000000.tiff"
+ },
+ "xtgwopfs4147hy0mk-0000008192-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000000000-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xq1enaamemkpi4cnq-0000000000-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xq1enaamemkpi4cnq-0000000000-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000008192-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xtgwopfs4147hy0mk-0000008192-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xtgwopfs4147hy0mk-0000000000-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xtgwopfs4147hy0mk-0000000000-0000008192.tiff"
+ },
+ "xtgwopfs4147hy0mk-0000008192-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xq1enaamemkpi4cnq-0000000000-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xq1enaamemkpi4cnq-0000000000-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xtgwopfs4147hy0mk-0000008192-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xtgwopfs4147hy0mk-0000000000-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xtgwopfs4147hy0mk-0000000000-0000008192.tiff"
+ },
+ "xtygvs0mekoa72o3y-0000000000-0000000000": {
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xtygvs0mekoa72o3y-0000008192-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xtygvs0mekoa72o3y-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000008192-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000008192-0000008192.tiff"
+ },
+ "xtygvs0mekoa72o3y-0000000000-0000008192": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xtygvs0mekoa72o3y-0000008192-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000008192-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xtygvs0mekoa72o3y-0000000000-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000000000-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000008192-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000008192-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xpom18rl2bxi8gz0f-0000008192-0000000000.tiff"
+ },
+ "xtygvs0mekoa72o3y-0000008192-0000008192": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x2iyvfex28s1hyb88-0000000000-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x90f3oec3bp2ojhvf-0000000000-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000008192-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xtygvs0mekoa72o3y-0000000000-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xtygvs0mekoa72o3y-0000000000-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000000000-0000000000.tiff"
+ },
+ "xuvwe8stcmfvnlsmp-0000008192-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvc0hxstwus2jr6lr-0000000000-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvxavgkteshxmfdye-0000000000-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbottocf091xrhyei-0000008192-0000008192.tiff"
+ },
+ "xvc0hxstwus2jr6lr-0000000000-0000008192": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvc0hxstwus2jr6lr-0000008192-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvxavgkteshxmfdye-0000008192-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvxavgkteshxmfdye-0000000000-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbottocf091xrhyei-0000008192-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xuvwe8stcmfvnlsmp-0000008192-0000000000.tiff"
+ },
+ "xvc0hxstwus2jr6lr-0000008192-0000008192": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x2xxrx4g3sdnbn60e-0000000000-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000000000-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvxavgkteshxmfdye-0000008192-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvc0hxstwus2jr6lr-0000000000-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvxavgkteshxmfdye-0000000000-0000000000.tiff"
+ },
+ "xvdv6jgeza5w1yce3-0000008192-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x5zzoiich9t4urfbk-0000000000-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x0ov1n9sunjx7719y-0000000000-0000000000.tiff"
+ },
+ "xvxavgkteshxmfdye-0000000000-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvc0hxstwus2jr6lr-0000008192-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvxavgkteshxmfdye-0000008192-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvxavgkteshxmfdye-0000008192-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvc0hxstwus2jr6lr-0000000000-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbottocf091xrhyei-0000008192-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xuvwe8stcmfvnlsmp-0000008192-0000000000.tiff"
+ },
+ "xvxavgkteshxmfdye-0000008192-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x2xxrx4g3sdnbn60e-0000000000-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000000000-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000000000-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvc0hxstwus2jr6lr-0000008192-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvxavgkteshxmfdye-0000008192-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvc0hxstwus2jr6lr-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvxavgkteshxmfdye-0000000000-0000000000.tiff"
+ },
+ "xvxavgkteshxmfdye-0000008192-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000000000-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xksoe6pk8f2d4ikis-0000000000-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xfph4n6dxma9g5bvs-0000000000-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvxavgkteshxmfdye-0000008192-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xvxavgkteshxmfdye-0000000000-0000000000.tiff"
+ },
+ "xw06qzo6b1yawlf5v-0000000000-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xtygvs0mekoa72o3y-0000008192-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000008192-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000008192-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xtygvs0mekoa72o3y-0000000000-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000000000-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000008192-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xpom18rl2bxi8gz0f-0000008192-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xpom18rl2bxi8gz0f-0000008192-0000008192.tiff"
+ },
+ "xw06qzo6b1yawlf5v-0000000000-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000008192-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000008192-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000000000-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xpom18rl2bxi8gz0f-0000008192-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xpom18rl2bxi8gz0f-0000008192-0000008192.tiff"
+ },
+ "xw06qzo6b1yawlf5v-0000008192-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x2iyvfex28s1hyb88-0000000000-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x90f3oec3bp2ojhvf-0000000000-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x90f3oec3bp2ojhvf-0000000000-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xtygvs0mekoa72o3y-0000008192-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000008192-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xtygvs0mekoa72o3y-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000000000-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000000000-0000008192.tiff"
+ },
+ "xw06qzo6b1yawlf5v-0000008192-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x90f3oec3bp2ojhvf-0000000000-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x90f3oec3bp2ojhvf-0000000000-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000008192-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000000000-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000000000-0000008192.tiff"
+ },
+ "xwf1jupjqlbncricp-0000000000-0000000000": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000008192-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000008192-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xg3cu1s0qpzocqkbx-0000008192-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xg3cu1s0qpzocqkbx-0000008192-0000008192.tiff"
+ },
+ "xwf1jupjqlbncricp-0000000000-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000008192-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000008192-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x62l1yfpptiqx59a0-0000008192-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000000000-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x62l1yfpptiqx59a0-0000000000-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xg3cu1s0qpzocqkbx-0000008192-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xg3cu1s0qpzocqkbx-0000008192-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x6wpzk5hgqf00s365-0000008192-0000000000.tiff"
+ },
+ "xwf1jupjqlbncricp-0000008192-0000000000": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x4bapj5lg38uj3t3h-0000000000-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x4bapj5lg38uj3t3h-0000000000-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000008192-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000000000-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000000000-0000008192.tiff"
+ },
+ "xwf1jupjqlbncricp-0000008192-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x4bapj5lg38uj3t3h-0000000000-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x4bapj5lg38uj3t3h-0000000000-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000008192-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x62l1yfpptiqx59a0-0000008192-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000000000-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xwf1jupjqlbncricp-0000000000-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x62l1yfpptiqx59a0-0000000000-0000000000.tiff"
+ },
+ "xwgl5hn2w9w1u5rxe-0000000000-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xf2bvdwl7ypxqqb6z-0000008192-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xwgl5hn2w9w1u5rxe-0000008192-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xf2bvdwl7ypxqqb6z-0000000000-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x5zzoiich9t4urfbk-0000008192-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/x0ov1n9sunjx7719y-0000008192-0000000000.tiff"
+ },
+ "xwgl5hn2w9w1u5rxe-0000008192-0000000000": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xwmyai6vnmnx7iv5a-0000000000-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xf2bvdwl7ypxqqb6z-0000008192-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xf2bvdwl7ypxqqb6z-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xwgl5hn2w9w1u5rxe-0000000000-0000000000.tiff"
+ },
+ "xwmyai6vnmnx7iv5a-0000000000-0000000000": {
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xf2bvdwl7ypxqqb6z-0000008192-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/58S/xwgl5hn2w9w1u5rxe-0000008192-0000000000.tiff"
+ },
+ "xwqgepqptgoiuowyd-0000000000-0000000000": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000008192-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000008192-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x8kqjqwhe6q6z6ik3-0000000000-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000000000-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xmxmyp6potvc000r7-0000008192-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000008192-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000008192-0000008192.tiff"
+ },
+ "xwqgepqptgoiuowyd-0000000000-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000008192-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000008192-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xpom18rl2bxi8gz0f-0000008192-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000000000-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xpom18rl2bxi8gz0f-0000000000-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000008192-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xbx8gygz67ukw6wlq-0000008192-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xjc3h146slqspr8ln-0000008192-0000000000.tiff"
+ },
+ "xwqgepqptgoiuowyd-0000008192-0000000000": {
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xtygvs0mekoa72o3y-0000000000-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xtygvs0mekoa72o3y-0000000000-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000008192-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/x8kqjqwhe6q6z6ik3-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000000000-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000000000-0000008192.tiff"
+ },
+ "xwqgepqptgoiuowyd-0000008192-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xtygvs0mekoa72o3y-0000000000-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xtygvs0mekoa72o3y-0000000000-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xw06qzo6b1yawlf5v-0000000000-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000008192-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xpom18rl2bxi8gz0f-0000008192-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000000000-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xwqgepqptgoiuowyd-0000000000-0000008192.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/59S/xpom18rl2bxi8gz0f-0000000000-0000000000.tiff"
+ },
+ "xzpsj8gcwniu5zqo6-0000000000-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000008192-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000008192-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000008192-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000000000-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000000000-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/x01idsc0gzfvice22-0000008192-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xkdej3f4avvmdvrxk-0000008192-0000000000.tiff"
+ },
+ "xzpsj8gcwniu5zqo6-0000000000-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000008192-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000008192-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xd3xddygxlf26p6nk-0000008192-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000000000-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xkdej3f4avvmdvrxk-0000008192-0000000000.tiff"
+ },
+ "xzpsj8gcwniu5zqo6-0000008192-0000000000": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xdcstpykqrceomctk-0000000000-0000008192.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000000000-0000000000.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000000000-0000008192.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000008192-0000008192.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000008192-0000008192.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xadzb7w2quemdq9tu-0000000000-0000008192.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000000000-0000000000.tiff",
+  "1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000000000-0000008192.tiff"
+ },
+ "xzpsj8gcwniu5zqo6-0000008192-0000008192": {
+  "-1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000000000-0000000000.tiff",
+  "-1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xohf7dqlyof49clmm-0000000000-0000008192.tiff",
+  "-1,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xtgwopfs4147hy0mk-0000000000-0000000000.tiff",
+  "0,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000008192-0000000000.tiff",
+  "0,1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xd3xddygxlf26p6nk-0000008192-0000000000.tiff",
+  "1,-1": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000000000-0000000000.tiff",
+  "1,0": "s3://us-west-2.opendata.source.coop/tge-labs/aef/v1/annual/2020/60S/xzpsj8gcwniu5zqo6-0000000000-0000008192.tiff"
+ }
+}

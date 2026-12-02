@@ -321,6 +321,11 @@ RESID_MIN_N = 20
 # paired cells, so they sum to < 100% if some GEDI values exceed the last bin edge.
 RESID_HIST_FRAC = 0.35
 RESID_HIST_COLOR = "0.80"
+# "box" (boxplots) or "pointrange" (median dot + IQR bar + whisker line); --resid-style overrides.
+RESID_STYLE = "box"
+# Font sizes in the residual column, matched to the map titles (11) rather than the old 6-7.5, which
+# printed at ~2.5 pt once the 15 in figure is scaled to the text width (reviewer, 2026-11-30).
+RESID_FS_TICK, RESID_FS_LABEL, RESID_FS_LEGEND = 10, 11, 11
 # Model colours (Paul Tol 'muted', user-set 2026-10-06): AGBD #332288, AEF #117733, AEF+ #44AA99,
 # other GFM (SSL4EO / TerraMind) #88CCEE, ESA CCI #CC6677.
 MODEL_COLORS = {"agbd": "#332288", "aef": "#117733", "ssl4eo": "#88CCEE", "cci": "#CC6677"}
@@ -707,7 +712,7 @@ def _median_color(hex_color) :
     return "white" if 0.2126 * r + 0.7152 * g + 0.0722 * b < 0.45 else "black"
 
 
-def draw_residuals(ax, spec, keys) :
+def draw_residuals(ax, spec, keys, style = None) :
     """
     Boxplots of (prediction - GEDI) per GEDI-AGB bin for the maps in `keys`, on the region's paired
     GEDI cells (the RMSE-label set). Returns the (low, high) whisker extent drawn, for a shared ylim.
@@ -716,6 +721,7 @@ def draw_residuals(ax, spec, keys) :
     - ax: the panel's axes.
     - spec (dict): a TILES entry.
     - keys (list): AGB map keys to show, in ROWS order; each must be in the tile's pairing.
+    - style (str or None): "box" or "pointrange"; None = RESID_STYLE.
     """
     _, _, ref, preds = gedi_pairs(spec)
     lbs, ubs = RESID_BINS[:-1], RESID_BINS[1:]
@@ -730,12 +736,9 @@ def draw_residuals(ax, spec, keys) :
     xa = blended_transform_factory(ax.transData, ax.transAxes)
     ax.bar(range(n_bins), heights, width = 0.92, bottom = 0, transform = xa, color = RESID_HIST_COLOR,
            alpha = 0.5, linewidth = 0, zorder = 1)
-    # Labels at the BASE of each bar (the part of the panel boxes reach least often), with a white
-    # halo so they stay legible where a low whisker does cross them.
-    halo = [pe.withStroke(linewidth = 1.6, foreground = "white")]
-    for i, sh in enumerate(share) :
-        ax.text(i, 0.015, f"{sh * 100:.0f}%", transform = xa, ha = "center", va = "bottom",
-                fontsize = 6, color = "0.30", zorder = 5, path_effects = halo)
+    # No % labels on the bars (2026-11-30, reviewer: text unreadable in print); the bars' meaning is
+    # given once, in the column legend.
+    style = style or RESID_STYLE
     width = 0.8 / max(1, n_keys)
     offsets = (np.arange(n_keys) - (n_keys - 1) / 2.0) * width
     lo, hi = np.inf, -np.inf
@@ -747,25 +750,42 @@ def draw_residuals(ax, spec, keys) :
             if sel.sum() >= RESID_MIN_N : data.append(res[sel]) ; pos.append(i + off)
         if not data : continue
         edge = _darken(MODEL_COLORS[k])
-        bp = ax.boxplot(data, positions = pos, widths = width * 0.82, patch_artist = True,
-                        showfliers = False, zorder = 3,
-                        boxprops = dict(facecolor = MODEL_COLORS[k], edgecolor = edge, linewidth = 0.8),
-                        whiskerprops = dict(color = edge, linewidth = 0.8),
-                        capprops = dict(color = edge, linewidth = 0.8),
-                        medianprops = dict(color = _median_color(MODEL_COLORS[k]), linewidth = 1.1))
-        for w in bp["whiskers"] :
-            y = w.get_ydata() ; lo = min(lo, np.min(y)) ; hi = max(hi, np.max(y))
+        if style == "box" :
+            bp = ax.boxplot(data, positions = pos, widths = width * 0.82, patch_artist = True,
+                            showfliers = False, zorder = 3,
+                            boxprops = dict(facecolor = MODEL_COLORS[k], edgecolor = edge, linewidth = 1.0),
+                            whiskerprops = dict(color = edge, linewidth = 1.0),
+                            capprops = dict(color = edge, linewidth = 1.0),
+                            medianprops = dict(color = _median_color(MODEL_COLORS[k]), linewidth = 1.6))
+            for w in bp["whiskers"] :
+                y = w.get_ydata() ; lo = min(lo, np.min(y)) ; hi = max(hi, np.max(y))
+        elif style == "pointrange" :
+            # Same statistics as the boxes (median, IQR, 1.5 IQR whiskers clipped to the data), drawn
+            # as a dot on a thick IQR bar on a thin whisker line: three marks per bin instead of a
+            # filled box, so the three models stay separable in a small panel.
+            for d, x in zip(data, pos) :
+                q1, med, q3 = np.percentile(d, [25, 50, 75])
+                w_lo = d[d >= q1 - 1.5 * (q3 - q1)].min() ; w_hi = d[d <= q3 + 1.5 * (q3 - q1)].max()
+                ax.plot([x, x], [w_lo, w_hi], color = MODEL_COLORS[k], linewidth = 1.0, zorder = 3,
+                        solid_capstyle = "butt")
+                ax.plot([x, x], [q1, q3], color = MODEL_COLORS[k], linewidth = 4.0, zorder = 3,
+                        solid_capstyle = "butt")
+                ax.plot(x, med, "o", ms = 4.5, mfc = "white", mec = edge, mew = 1.1, zorder = 4)
+                lo = min(lo, w_lo) ; hi = max(hi, w_hi)
+        else : raise ValueError(f"unknown residual style {style!r}")
     ax.axhline(0, color = "black", linestyle = "--", alpha = 0.6, linewidth = 0.8, zorder = 2)
     ax.yaxis.grid(True, color = "0.85", linewidth = 0.6, zorder = 1)
     ax.set_axisbelow(True)
     ax.set_xlim(-0.5, n_bins - 0.5)
-    ax.set_xticks(range(n_bins))
-    ax.set_xticklabels([f"{lb}-{ub}" for lb, ub in zip(lbs, ubs)], fontsize = 7)
+    # Ticks at the bin EDGES (0, 100, ..., 500) rather than "0-100" labels at bin centres: the range
+    # labels only fit this panel at an unreadable size.
+    ax.set_xticks(np.arange(n_bins + 1) - 0.5)
+    ax.set_xticklabels([f"{e}" for e in RESID_BINS], fontsize = RESID_FS_TICK)
     # Tick labels on the RIGHT: the left edge abuts the CCI map, with no room for labels. The panel was
     # created with its ticks blanked (like every map panel), so the y locator is restored explicitly.
     ax.yaxis.set_major_locator(MaxNLocator(nbins = 5, integer = True))
     ax.yaxis.tick_right()
-    ax.tick_params(axis = "y", labelsize = 7.5, length = 2)
+    ax.tick_params(axis = "y", labelsize = RESID_FS_TICK, length = 2)
     ax.tick_params(axis = "x", length = 2)
     return lo, hi
 
@@ -1077,10 +1097,11 @@ def make_figure(out_path, dpi, rows, tiles, regions_as_rows = True, allow_missin
             # other. The region label is just region (tile): per-model GEDI RMSE sits on each panel.
             if regions_as_rows :
                 if t == 0 : ax.set_title(row["label"], fontsize = 11, fontweight = "bold", pad = 6)
-                # Horizontal, on two lines (region / tile), so it reads without tilting the head.
+                # Rotated 90 deg, on two lines (region / tile). It was horizontal, but at 1.26 in wide
+                # ("North America") it cost ~7% of the printed figure size (reviewer: text too small).
                 if s == 0 : ax.set_ylabel(region_label.replace("  ", "\n"), fontsize = 11,
-                                          fontweight = "bold", rotation = 0, ha = "right",
-                                          va = "center", labelpad = 10)
+                                          fontweight = "bold", rotation = 90, ha = "center",
+                                          va = "bottom", labelpad = 6)
             else :
                 if s == 0 : ax.set_title(region_label, fontsize = 11, fontweight = "bold", pad = 8)
                 if t == 0 : ax.set_ylabel(row["label"], fontsize = 12, fontweight = "bold",
@@ -1092,31 +1113,30 @@ def make_figure(out_path, dpi, rows, tiles, regions_as_rows = True, allow_missin
     # edge, units on the column title.
     if resid_axes :
         pad = 0.05 * (resid_hi - resid_lo)
-        # Headroom above the highest whisker for the per-panel model key, so the key never sits on
-        # a box (21NZD's CCI reaches the top of the shared range).
-        key_room = 0.17 * (resid_hi - resid_lo)
         last = max(t for _, t, _ in resid_axes)
-        # Model key on EVERY residual panel, one row along its top. Short labels so three fit in a
-        # ~2.3 in panel; the grey share bars need no key (their % labels say what they are).
-        short = {"aef" : "AEF", "agbd" : "AGBD features", "ssl4eo" : "SSL4EO", "cci" : "ESA CCI"}
+        # ONE model key for the column (it was repeated on every panel at 6.5 pt), in the empty grid
+        # cell under the column, beside the colorbar. "AGBD" not "AGBD features", so it fits large.
+        short = {"aef" : "AEF", "agbd" : "AGBD", "ssl4eo" : "SSL4EO", "cci" : "ESA CCI"}
         handles = [Patch(facecolor = MODEL_COLORS[k], edgecolor = _darken(MODEL_COLORS[k]), label = short[k])
                    for k in resid_keys]
-        # Ticks only over the data range: the key strip above it would otherwise get a tick (and a
-        # grid line) at a value no box reaches.
-        ticks = [v for v in MaxNLocator(nbins = 5, integer = True).tick_values(resid_lo - pad, resid_hi + pad)
-                 if resid_lo - pad <= v <= resid_hi + pad]
+        ticks = MaxNLocator(nbins = 5, integer = True).tick_values(resid_lo - pad, resid_hi + pad)
+        ticks = [v for v in ticks if resid_lo - pad <= v <= resid_hi + pad]
         for ax, t, s in resid_axes :
-            ax.set_ylim(resid_lo - pad, resid_hi + pad + key_room)
+            ax.set_ylim(resid_lo - pad, resid_hi + pad)
             ax.set_yticks(ticks)
-            ax.legend(handles = handles, loc = "upper center", ncol = len(handles), fontsize = 6.5,
-                      frameon = False, handlelength = 1.0, handleheight = 0.8, handletextpad = 0.35,
-                      columnspacing = 0.8, borderaxespad = 0.25)
             if regions_as_rows :
                 if t != last : ax.tick_params(axis = "x", labelbottom = False)
-                else : ax.set_xlabel("GEDI AGB bin (Mg/ha)", fontsize = 9)
+                else : ax.set_xlabel("GEDI AGB (Mg/ha)", fontsize = RESID_FS_LABEL)
                 if t == 0 : ax.set_title("Binned residuals\n"
                                          r"$\mathbf{AGB}_{\mathbf{pred}} - \mathbf{AGB}_{\mathbf{GEDI}}$ (Mg/ha)",
                                          fontsize = 11, fontweight = "bold", pad = 6)
+        if regions_as_rows :
+            s_resid = resid_axes[0][2]
+            leg_ax = fig.add_subplot(gs[len(tiles), s_resid]) ; leg_ax.axis("off")
+            leg_ax.legend(handles = handles, loc = "upper center", ncol = len(handles),
+                          fontsize = RESID_FS_LEGEND, frameon = False, handlelength = 1.1,
+                          handletextpad = 0.4, columnspacing = 0.9, borderaxespad = 0,
+                          bbox_to_anchor = (0.5, -1.2))
 
     agb = [i for i, row in enumerate(rows) if row["key"] in AGB_KEYS]
     if agb :
@@ -1180,6 +1200,8 @@ if __name__ == "__main__" :
                         default = "regions-as-rows",
                         help = "regions-as-rows: one region per figure row, sources as columns. "
                                "regions-as-cols: the original layout, one region per column.")
+    parser.add_argument("--resid-style", choices = ("box", "pointrange"), default = None,
+                        help = f"Residual column style. Default: {RESID_STYLE}.")
     parser.add_argument("--allow-missing", action = "store_true",
                         help = "Draw placeholders for panels with no input instead of exiting. "
                                "PREVIEW ONLY.")
@@ -1189,6 +1211,7 @@ if __name__ == "__main__" :
                                "striping. Omit for native 10 m resolution, which is the default.")
     args = parser.parse_args()
 
+    if args.resid_style is not None : RESID_STYLE = args.resid_style
     if args.render_px is not None :
         RENDER_PX = args.render_px
         print(f"WARNING: rendering at ~{RENDER_PX} px/panel (preview). "
