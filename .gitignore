@@ -82,7 +82,8 @@ manuscript/
 # uv virtual environment (uv.lock IS committed)
 .venv/
 
-experiments/generalization/eval_ablations/*
+experiments/generalization/eval_ablations/south_asia_analysis/
+experiments/generalization/eval_ablations/*.md
 experiments/generalization/EXTENDED.md
 
 experiments/spatial_autocorrelation/*
