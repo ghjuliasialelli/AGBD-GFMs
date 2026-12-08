@@ -8,4 +8,4 @@
 #SBATCH --job-name=pangaea
 #SBATCH --gpus=rtx_4090:1
 
-HYDRA_FULL_ERROR=1 TQDM_DISABLE=1 torchrun --rdzv-backend=c10d --rdzv-endpoint=localhost:0 --nnodes=1 --nproc_per_node=1 pangaea/run.py --config-name=test ckpt_dir=20260302_122832_0a0410_prithvi_reg_upernet_agbdlite_evalbig
+HYDRA_FULL_ERROR=1 TQDM_DISABLE=1 torchrun --rdzv-backend=c10d --rdzv-endpoint=localhost:0 --nnodes=1 --nproc_per_node=1 pangaea/run.py --config-name=test ckpt_dir=20260719_215231_974fdb_prithvi_reg_upernet_agbdlite_evalbig

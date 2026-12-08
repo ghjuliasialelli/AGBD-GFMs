@@ -3,7 +3,7 @@
 [![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![project website](https://img.shields.io/badge/Project%20Website-6cc967 )](https://agbd-gfm.github.io/) [![arXiv](https://img.shields.io/badge/arXiv-2608.04792-b31b1b.svg?style=flat-square)](https://arxiv.org/abs/2608.04792)
 
 This repository contains the code used to create the results presented in the paper "Multi-Modal, Multi-Temporal Geospatial Foundation Models Improve Global Above-Ground Biomass Estimation" ([arXiv:2608.04792](https://arxiv.org/abs/2608.04792), currently under review).
-The trained weights, the AGBD-Lite embeddings and the inputs of the paper figures are in the accompanying [data record](#data-record) on the ETH Research Collection.
+The trained weights, the AGBD-Lite embeddings and the inputs of the paper figures are in the accompanying [data record](#data-record) on the ETH Research Collection. The record will be available once the paper is published.
 
 :email: For all correspondence, contact [Ghjulia Sialelli](mailto:gsialelli@ethz.ch). 
 
@@ -61,6 +61,8 @@ The normalisation statistics (`data/patches/*_statistics_*.pkl`) are in the repo
 recomputed with the `compute_statistics.py` scripts under `data/`.
 
 ### Data record
+
+**The data record is not available yet: it will be released when the paper is published.**
 
 The data record on the ETH Research Collection holds what is too large for GitHub:
 - our trained weights (supervised models and PANGAEA runs);

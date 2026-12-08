@@ -8,4 +8,4 @@
 #SBATCH --job-name=pangaea
 #SBATCH --gpus=rtx_4090:1
 
-torchrun --rdzv-backend=c10d --rdzv-endpoint=localhost:0 --nnodes=1 --nproc_per_node=1 pangaea/run.py --config-name=test ckpt_dir=20260323_103540_33b2e8_terramind_optical_tiny_reg_upernet_agbdlite
+torchrun --rdzv-backend=c10d --rdzv-endpoint=localhost:0 --nnodes=1 --nproc_per_node=1 pangaea/run.py --config-name=test ckpt_dir=20260717_190054_d16fbc_terramind_optical_tiny_reg_upernet_agbdlite
