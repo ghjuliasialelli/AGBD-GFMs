@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Multi-Modal, Multi-Temporal Geospatial Foundation Models Improve Global Above-Ground Biomass Estimation"
+type: software
+license: MIT
+repository-code: "https://github.com/ghjuliasialelli/AGBD-GFMs"
+authors:
+  - family-names: Sialelli
+    given-names: Ghjulia
+    affiliation: "ETH Zurich"
+    email: gsialelli@ethz.ch
+  - family-names: Scheibenreif
+    given-names: Linus
+    affiliation: "ETH Zurich"
+  - family-names: Wegner
+    given-names: "Jan Dirk"
+    affiliation: "University of Zurich"
+  - family-names: Schindler
+    given-names: Konrad
+    affiliation: "ETH Zurich"
+preferred-citation:
+  type: article
+  title: "Multi-Modal, Multi-Temporal Geospatial Foundation Models Improve Global Above-Ground Biomass Estimation"
+  authors:
+    - family-names: Sialelli
+      given-names: Ghjulia
+    - family-names: Scheibenreif
+      given-names: Linus
+    - family-names: Wegner
+      given-names: "Jan Dirk"
+    - family-names: Schindler
+      given-names: Konrad
+  year: 2026
+  journal: "arXiv preprint"
+  url: "https://arxiv.org/abs/2608.04792"
+  doi: "10.48550/arXiv.2608.04792"
+  identifiers:
+    - type: other
+      value: "arXiv:2608.04792"
+      description: "arXiv preprint ID"

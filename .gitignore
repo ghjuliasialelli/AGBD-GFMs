@@ -1,0 +1,31 @@
+# python
+__pycache__/
+*.py[cod]
+
+# uv virtual environment (uv.lock IS committed)
+.venv/
+
+# Large artifacts: trained weights, embeddings and figure inputs are in the paper's data record
+# (ETH Research Collection, see README.md "Data record"), installed by data/install_record.py.
+*.pth
+data/weights/
+data/figure_inputs/
+data/AEF/
+data/eval_plots/
+data/patches/**/*.h5
+data/patches/*.h5
+data/patches/subsampled_indices.pkl
+data/aef/dwn_errors/
+data/aef/distribution/training_coordinates.csv
+
+# Outputs written by the code (cached predictions, PANGAEA test dumps, AGBref outputs, wandb logs)
+model/eval/results/*.h5
+model/wandb/
+wandb/
+benchmark_pangaea/checkpoints/
+benchmark_pangaea/results/
+comparison/agbref/results/
+comparison/agbref/plots/
+
+# LaTeX source of the paper (authored on Overleaf) and the exported manuscript figures
+manuscript/

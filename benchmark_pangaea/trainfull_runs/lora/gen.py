@@ -1,0 +1,73 @@
+# Generates the FULL-on-FULL training launchers for ONE fine-tuning regime: train on the
+# full AGBD dataset (dataset=agbd), as opposed to ../../train_runs/, which trains on
+# AGBD-Lite. The regime is this script's own parent directory name (here: lora); copy
+# this file into a sibling regime directory and it retargets itself.
+#
+#   train_runs/     AGBD-Lite -> (tested on) AGBD-Lite   test_runs/
+#                   AGBD-Lite -> AGBD-test               evalbig_runs/
+#   trainfull_runs/ AGBD      -> AGBD-test               testfull_runs/   <- this
+#
+# Only a handful of encoders are scaled up to full AGBD, so each regime lists its own.
+# Collect the resulting run-directory names into ../../configs/full_<regime>.txt, which
+# ../../testfull_runs/<regime>/gen.py reads.
+#
+# Unlike AGBD-Lite (auto-downloaded from Zenodo), full AGBD is staged to $TMPDIR by the
+# launcher itself, and run.py is pointed there via dataset.root_path_cluster.
+#
+# Wall time: a frozen-encoder full-AGBD run (4x4090, bs=32/GPU) reached only epoch 7 of 80
+# after 2d17h, so no full-AGBD run completes n_epochs inside 120h -- the paper's number
+# is its checkpoint__best.pth. LoRA runs are slower still (encoder in the autograd graph).
+
+import os
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
+from staging import DATA_VARS, STAGE_TRAIN  # noqa: E402
+
+path_script = os.path.dirname(os.path.abspath(__file__))
+REGIME = os.path.basename(path_script)
+
+base_text = """#!/bin/bash
+#SBATCH --nodes=1
+#SBATCH --cpus-per-task=24
+#SBATCH --time=120:00:00
+#SBATCH --output=/cluster/scratch/gsialelli/logs/pangaea-%A.txt
+#SBATCH --error=/cluster/scratch/gsialelli/logs/pangaea-%A.txt
+#SBATCH --mem-per-cpu=4G
+#SBATCH --job-name=pangaea
+#SBATCH --gpus=rtx_4090:4
+
+""" + DATA_VARS + "\n" + STAGE_TRAIN + "\n"
+
+# Per-regime run.py overrides and the encoders scaled up to full AGBD.
+REGIMES = {
+    'lora':   {'overrides': 'finetune=true lora=default ', 'encoders': ['terramind_tiny']},
+}
+
+# `batch_size` is PER GPU. terramind_tiny ran its AGBD-Lite LoRA run at the default bs=32
+# (20260922_172445_017c55_terramind_tiny_lora_reg_upernet_agbdlite), so it takes the default.
+BATCH_SIZE = {}
+DEFAULT_BATCH_SIZE = 32
+
+if REGIME not in REGIMES:
+    raise SystemExit(f"Unknown regime directory '{REGIME}': expected one of {sorted(REGIMES)}")
+
+overrides = REGIMES[REGIME]['overrides']
+for encoder in REGIMES[REGIME]['encoders']:
+
+    batch_size = BATCH_SIZE.get(REGIME, {}).get(encoder, DEFAULT_BATCH_SIZE)
+
+    command = f"""HYDRA_FULL_ERROR=1 torchrun --rdzv-backend=c10d --rdzv-endpoint=localhost:0 --nnodes=1 --nproc_per_node=4 pangaea/run.py  --config-name=train  dataset=agbd  encoder={encoder}  decoder=reg_upernet  preprocessing=reg_resize  criterion=mse  task=regression {overrides}batch_size={batch_size} num_workers=6 test_num_workers=6 test_batch_size=32 use_wandb=True task.trainer.eval_interval=0.25 dataset.root_path_cluster=${{TMPDIR}} task.trainer.log_interval=100
+"""
+    print()
+    print("Encoder: ", encoder)
+    print(command)
+
+    with open(os.path.join(path_script, f"{encoder}.sh"), "w") as f:
+        f.write(base_text)
+        f.write(command)
+
+# The sbatch hints. These launchers are run from the pangaea-bench fork.
+print(f"# full-on-full, {REGIME}: {len(REGIMES[REGIME]['encoders'])} launchers")
+for encoder in REGIMES[REGIME]['encoders']:
+    print(f"sbatch {path_script}/{encoder}.sh")
