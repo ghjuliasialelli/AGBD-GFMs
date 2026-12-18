@@ -67,24 +67,24 @@ if [ "$AGBD_ENV" == "cluster" ]; then
     if [ "$tmpdir" == "true" ]; then
         echo "Using TMPDIR for dataset"
         if [ "$lite" == "true" ]; then
-            rclone copy ${AGBD_CLUSTER_H5}/AGBD-Lite/ ${TMPDIR} --exclude "AGBD-test.h5" --include "*.h5" --include "AGBD-Lite-statistics.pkl" --transfers 16 --checkers 32
-            cp ${AGBD_CLUSTER_EMBEDDINGS}/AGBD-Lite/embeddings_train_lite.csv ${TMPDIR}
-            cp ${AGBD_CLUSTER_AUX}/agbd-lite/mapping_lite_to_og.pkl ${TMPDIR}
+            rclone copy ${AGBD_CLUSTER_H5}/AGBD-Lite/ ${TMPDIR} --exclude "AGBD-test.h5" --include "*.h5" --include "AGBD-Lite-statistics.pkl" --transfers 16 --checkers 32 || { echo "Staging failed (exit $?), aborting" >&2; exit 1; }
+            cp ${AGBD_CLUSTER_EMBEDDINGS}/AGBD-Lite/embeddings_train_lite.csv ${TMPDIR} || { echo "Staging failed (exit $?), aborting" >&2; exit 1; }
+            cp ${AGBD_CLUSTER_AUX}/agbd-lite/mapping_lite_to_og.pkl ${TMPDIR} || { echo "Staging failed (exit $?), aborting" >&2; exit 1; }
             if [ "$lite_eval_big" == "true" ]; then
-                rclone copy ${AGBD_CLUSTER_H5}/AGBD-Lite/AGBD-test.h5 ${TMPDIR} --transfers 16 --checkers 32
+                rclone copy ${AGBD_CLUSTER_H5}/AGBD-Lite/AGBD-test.h5 ${TMPDIR} --transfers 16 --checkers 32 || { echo "Staging failed (exit $?), aborting" >&2; exit 1; }
             fi
         fi
         if [ "$lite" == "false" ]; then
-            rclone copy ${AGBD_CLUSTER_H5}/ ${TMPDIR} --include "*v4_*-20.h5" --include "*statistics*.pkl" --transfers 16 --checkers 32
+            rclone copy ${AGBD_CLUSTER_H5}/ ${TMPDIR} --include "*v4_*-20.h5" --include "*statistics*.pkl" --transfers 16 --checkers 32 || { echo "Staging failed (exit $?), aborting" >&2; exit 1; }
         fi
         if [ "$aef" == "true" ]; then
-            rclone copy ${AGBD_CLUSTER_AEF_H5}/ ${TMPDIR} --include "*.h5" --include "*statistics*.pkl" --transfers 16 --checkers 32
+            rclone copy ${AGBD_CLUSTER_AEF_H5}/ ${TMPDIR} --include "*.h5" --include "*statistics*.pkl" --transfers 16 --checkers 32 || { echo "Staging failed (exit $?), aborting" >&2; exit 1; }
         fi
 
-        cp ${AGBD_CLUSTER_AGB}/biomes_splits_to_name.pkl ${TMPDIR}
-        cp ${AGBD_CLUSTER_EMBEDDINGS}/AGBD/embeddings_train.csv ${TMPDIR}
-        cp ${AGBD_CLUSTER_HELPER}/tiles_per_region.pkl ${TMPDIR}
-        cp ${AGBD_CLUSTER_AUX}/aef-dwn/AEF_overlaps.pkl ${TMPDIR}
+        cp ${AGBD_CLUSTER_AGB}/biomes_splits_to_name.pkl ${TMPDIR} || { echo "Staging failed (exit $?), aborting" >&2; exit 1; }
+        cp ${AGBD_CLUSTER_EMBEDDINGS}/AGBD/embeddings_train.csv ${TMPDIR} || { echo "Staging failed (exit $?), aborting" >&2; exit 1; }
+        cp ${AGBD_CLUSTER_HELPER}/tiles_per_region.pkl ${TMPDIR} || { echo "Staging failed (exit $?), aborting" >&2; exit 1; }
+        cp ${AGBD_CLUSTER_AUX}/aef-dwn/AEF_overlaps.pkl ${TMPDIR} || { echo "Staging failed (exit $?), aborting" >&2; exit 1; }
     else
         echo "Using SCRATCH for dataset"
     fi
@@ -225,7 +225,7 @@ if [ "$geo_ablation" == "true" ]; then
     if [ "$AGBD_ENV" == "cluster" ]; then
         task_id=$SLURM_ARRAY_TASK_ID
     else
-        task_id=1
+        task_id=${AGBD_TASK_ID:-1}  # local runs: pick the array task by hand
     fi
     hold_out_region=${regions[$(((task_id-1)/2))]}
     export AGBD_SEED=${seeds[$(((task_id-1)%2))]} # train.py: seed_everything(AGBD_SEED, workers=True)

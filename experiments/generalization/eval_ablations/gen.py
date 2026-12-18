@@ -53,6 +53,29 @@ JOBS = {
     },
 }
 
+# Seed replicates of the cross-region ("without") cells: each cell is reported as mean +- sd over JOBS[...]["without"]
+# plus these runs. Not used to generate scripts: evaluate each with  sbatch without_any.sh <run> <region>.
+# Training launchers: ../train_ablations/<config>_without_seeds.sh (tasks 1-2 SouthAsia, 3-4 Africa, 5-6 SouthAmerica;
+# seeds 7, 8). JOBS used seed 3 + region index (4, 5, 6). AEF SouthAsia: seeds 5, 6, 7 from aef_without_SouthAsia_seeds.sh.
+SEED_RUNS = {
+    "aef": {
+        "SouthAsia":    ["22556904-1", "22556904-2", "22556904-3"],
+        "Africa":       ["25267015-3", "25267015-4"],
+        "SouthAmerica": ["25267015-5", "25267015-6"],
+    },
+    "agbd": {
+        # 25267012_2-6 were cancelled and resubmitted: task 2 as 25271276, tasks 3-6 as 25270893
+        "SouthAsia":    ["25267012-1", "25271276-2"],
+        "Africa":       ["25270893-3", "25270893-4"],
+        "SouthAmerica": ["25270893-5", "25270893-6"],
+    },
+    "aef_agbd_star": {
+        "SouthAsia":    ["25267014-1", "25267014-2"],
+        "Africa":       ["25267014-3", "25267014-4"],
+        "SouthAmerica": ["25267014-5", "25267014-6"],
+    },
+}
+
 # Display name mapping (for filenames)
 CONFIG_DISPLAY = {
     "aef": "aef",

@@ -108,7 +108,7 @@ def build_script(source: str, scope: str, seeds=None, array=None) -> str:
             if [ "$AGBD_ENV" == "cluster" ]; then
                 task_id=$SLURM_ARRAY_TASK_ID
             else
-                task_id=1
+                task_id=${{AGBD_TASK_ID:-1}}  # local runs: pick the array task by hand
             fi
             hold_out_region=${{regions[$(((task_id-1)/{n}))]}}
             export AGBD_SEED=${{seeds[$(((task_id-1)%{n}))]}} # train.py: seed_everything(AGBD_SEED, workers=True)
@@ -116,6 +116,10 @@ def build_script(source: str, scope: str, seeds=None, array=None) -> str:
         """)
     # dedent() of the outer template strips 8 spaces; re-indent so the block lands at the same depth
     region_block = ''.join('            ' + l if l.strip() else l for l in region_block.splitlines(True))
+
+    # Node-local $TMPDIR request. AEF runs stage the AGBD h5s (~248 GB) plus the AEF h5s (~487 GB): 300G let Slurm pack
+    # 3 of them on one eu-g6 node (1.8 TB local disk) and rclone hit 'no space left on device' (25267015-3/4/5, 25267014-6).
+    tmp = '850G' if s['aef'] == 'true' else '300G'
 
     latlon = 'true' if (source != 'aef' and scope in {'2019', '2020_subset', '2019_2020_subset'}) else 'false'
 
@@ -130,7 +134,7 @@ def build_script(source: str, scope: str, seeds=None, array=None) -> str:
         #SBATCH --job-name=models
         #SBATCH --array={sc['array']}
         #SBATCH --gpus=rtx_4090:1
-        #SBATCH --tmp=300G
+        #SBATCH --tmp={tmp}
 
         # --- AGBD-GFMs config ----------------------------------------------------------
         # Locate config.sh at the repo root (walk up from the working directory) and
@@ -189,24 +193,24 @@ def build_script(source: str, scope: str, seeds=None, array=None) -> str:
             if [ "$tmpdir" == "true" ]; then
                 echo "Using TMPDIR for dataset"
                 if [ "$lite" == "true" ]; then
-                    rclone copy ${{AGBD_CLUSTER_H5}}/AGBD-Lite/ ${{TMPDIR}} --exclude "AGBD-test.h5" --include "*.h5" --include "AGBD-Lite-statistics.pkl" --transfers 16 --checkers 32
-                    cp ${{AGBD_CLUSTER_EMBEDDINGS}}/AGBD-Lite/embeddings_train_lite.csv ${{TMPDIR}}
-                    cp ${{AGBD_CLUSTER_AUX}}/agbd-lite/mapping_lite_to_og.pkl ${{TMPDIR}}
+                    rclone copy ${{AGBD_CLUSTER_H5}}/AGBD-Lite/ ${{TMPDIR}} --exclude "AGBD-test.h5" --include "*.h5" --include "AGBD-Lite-statistics.pkl" --transfers 16 --checkers 32 || {{ echo "Staging failed (exit $?), aborting" >&2; exit 1; }}
+                    cp ${{AGBD_CLUSTER_EMBEDDINGS}}/AGBD-Lite/embeddings_train_lite.csv ${{TMPDIR}} || {{ echo "Staging failed (exit $?), aborting" >&2; exit 1; }}
+                    cp ${{AGBD_CLUSTER_AUX}}/agbd-lite/mapping_lite_to_og.pkl ${{TMPDIR}} || {{ echo "Staging failed (exit $?), aborting" >&2; exit 1; }}
                     if [ "$lite_eval_big" == "true" ]; then
-                        rclone copy ${{AGBD_CLUSTER_H5}}/AGBD-Lite/AGBD-test.h5 ${{TMPDIR}} --transfers 16 --checkers 32
+                        rclone copy ${{AGBD_CLUSTER_H5}}/AGBD-Lite/AGBD-test.h5 ${{TMPDIR}} --transfers 16 --checkers 32 || {{ echo "Staging failed (exit $?), aborting" >&2; exit 1; }}
                     fi
                 fi
                 if [ "$lite" == "false" ]; then
-                    rclone copy ${{AGBD_CLUSTER_H5}}/ ${{TMPDIR}} --include "*v4_*-20.h5" --include "*statistics*.pkl" --transfers 16 --checkers 32
+                    rclone copy ${{AGBD_CLUSTER_H5}}/ ${{TMPDIR}} --include "*v4_*-20.h5" --include "*statistics*.pkl" --transfers 16 --checkers 32 || {{ echo "Staging failed (exit $?), aborting" >&2; exit 1; }}
                 fi
                 if [ "$aef" == "true" ]; then
-                    rclone copy ${{AGBD_CLUSTER_AEF_H5}}/ ${{TMPDIR}} --include "*.h5" --include "*statistics*.pkl" --transfers 16 --checkers 32
+                    rclone copy ${{AGBD_CLUSTER_AEF_H5}}/ ${{TMPDIR}} --include "*.h5" --include "*statistics*.pkl" --transfers 16 --checkers 32 || {{ echo "Staging failed (exit $?), aborting" >&2; exit 1; }}
                 fi
 
-                cp ${{AGBD_CLUSTER_AGB}}/biomes_splits_to_name.pkl ${{TMPDIR}}
-                cp ${{AGBD_CLUSTER_EMBEDDINGS}}/AGBD/embeddings_train.csv ${{TMPDIR}}
-                cp ${{AGBD_CLUSTER_HELPER}}/tiles_per_region.pkl ${{TMPDIR}}
-                cp ${{AGBD_CLUSTER_AUX}}/aef-dwn/AEF_overlaps.pkl ${{TMPDIR}}
+                cp ${{AGBD_CLUSTER_AGB}}/biomes_splits_to_name.pkl ${{TMPDIR}} || {{ echo "Staging failed (exit $?), aborting" >&2; exit 1; }}
+                cp ${{AGBD_CLUSTER_EMBEDDINGS}}/AGBD/embeddings_train.csv ${{TMPDIR}} || {{ echo "Staging failed (exit $?), aborting" >&2; exit 1; }}
+                cp ${{AGBD_CLUSTER_HELPER}}/tiles_per_region.pkl ${{TMPDIR}} || {{ echo "Staging failed (exit $?), aborting" >&2; exit 1; }}
+                cp ${{AGBD_CLUSTER_AUX}}/aef-dwn/AEF_overlaps.pkl ${{TMPDIR}} || {{ echo "Staging failed (exit $?), aborting" >&2; exit 1; }}
             else
                 echo "Using SCRATCH for dataset"
             fi
