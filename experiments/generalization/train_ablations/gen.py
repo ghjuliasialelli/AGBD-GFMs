@@ -1,5 +1,5 @@
 """
-Generate the 15 ablation .sh scripts in this directory.
+Generate the 15 ablation .sh scripts in this directory, plus the 3 cross-region seed launchers *_without_seeds.sh.
 
 Matrix:
     source axis: aef, agbd, aef_agbd*    (input modalities)
@@ -15,6 +15,7 @@ HERE = Path(__file__).resolve().parent
 
 SOURCES = ['aef', 'agbd', 'aef_agbd*']
 SCOPES  = ['without', 'only', '2019', '2020_subset', '2019_2020_subset']
+SEEDS   = [7, 8]   # extra seeds for the cross-region (without) cells, see main()
 
 # --- source axis: input modality toggles --------------------------------------
 SOURCE_CFG = {
@@ -79,10 +80,43 @@ SCOPE_CFG = {
 }
 
 
-def build_script(source: str, scope: str) -> str:
+def build_script(source: str, scope: str, seeds=None, array=None) -> str:
+    """seeds: seed replicates (see SEEDS below); every region gets each seed, task t = (region, seed) pair."""
     s, sc = SOURCE_CFG[source], SCOPE_CFG[scope]
+    if seeds is not None:
+        sc = dict(sc, array=array)
     # latlon is on when we have S2 input (i.e. source != aef) and we're in a
     # temporal-ablation scope, off otherwise.
+    if seeds is None:
+        region_block = dedent("""\
+            regions=("SouthAsia" "Africa" "SouthAmerica")
+            if [ "$AGBD_ENV" == "cluster" ]; then
+                region_id=$SLURM_ARRAY_TASK_ID
+            else
+                region_id=1
+            fi
+            hold_out_region=${regions[$((region_id-1))]}
+        """)
+    else:
+        n = len(seeds)
+        region_block = dedent(f"""\
+            # Seed replicates: task t holds out regions[(t-1)/{n}] with seed seeds[(t-1)%{n}]
+            # (SouthAsia {', '.join(f't{i+1}=seed {x}' for i, x in enumerate(seeds))}, then Africa, then SouthAmerica).
+            # The single-seed runs in the paper used seed 3+region_id (4, 5, 6), so these seeds are all new.
+            regions=("SouthAsia" "Africa" "SouthAmerica")
+            seeds=({' '.join(map(str, seeds))})
+            if [ "$AGBD_ENV" == "cluster" ]; then
+                task_id=$SLURM_ARRAY_TASK_ID
+            else
+                task_id=1
+            fi
+            hold_out_region=${{regions[$(((task_id-1)/{n}))]}}
+            export AGBD_SEED=${{seeds[$(((task_id-1)%{n}))]}} # train.py: seed_everything(AGBD_SEED, workers=True)
+            echo "Seed: $AGBD_SEED"
+        """)
+    # dedent() of the outer template strips 8 spaces; re-indent so the block lands at the same depth
+    region_block = ''.join('            ' + l if l.strip() else l for l in region_block.splitlines(True))
+
     latlon = 'true' if (source != 'aef' and scope in {'2019', '2020_subset', '2019_2020_subset'}) else 'false'
 
     return dedent(f"""\
@@ -305,14 +339,7 @@ def build_script(source: str, scope: str) -> str:
         geo_ablation="{sc['geo_ablation']}"
         keep_region="{sc['keep_region']}"
         if [ "$geo_ablation" == "true" ]; then
-            regions=("SouthAsia" "Africa" "SouthAmerica")
-            if [ "$AGBD_ENV" == "cluster" ]; then
-                region_id=$SLURM_ARRAY_TASK_ID
-            else
-                region_id=1
-            fi
-            hold_out_region=${{regions[$((region_id-1))]}}
-            if [ "$keep_region" == "true" ]; then
+{region_block}            if [ "$keep_region" == "true" ]; then
                 echo "Training only on region: $hold_out_region"
             else
                 echo "Holding out region: $hold_out_region"
@@ -536,6 +563,13 @@ def main():
             name = f"{source}_{scope}.sh"
             (HERE / name).write_text(build_script(source, scope))
             print(f"wrote {name}")
+    # Cross-region seed replicates (reviewers: 3 seeds per cross-region cell). AEF South Asia already has seeds 5/6/7
+    # (aef_without_SouthAsia_seeds.sh, runs 22556904-1/2/3), so the AEF launcher skips tasks 1-2.
+    for source in SOURCES:
+        name = f"{source}_without_seeds.sh"
+        array = '3-6' if source == 'aef' else '1-6'
+        (HERE / name).write_text(build_script(source, 'without', seeds=SEEDS, array=array))
+        print(f"wrote {name}")
 
 
 if __name__ == '__main__':
